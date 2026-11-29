@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T11:45:04.443866+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 130,
+    "est_seconds": 52
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Here is your morning briefing.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "Australian wrestler Bronson Reed dies aged 38, WWE says. Australian wrestler Bronson Reed dies aged 38, WWE says Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
+      "item_ids": [
+        "item_f4cf35cc936ea2e6e6ed"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 14
+    },
+    {
+      "type": "headline",
+      "text": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says. Two staff killed in Israeli strike on Gaza medical clinic, MSF says The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "item_ids": [
+        "item_b4c3740cb06f97abcfb4"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 18
+    },
+    {
+      "type": "headline",
+      "text": "OpenAI counter-sues Apple over alleged theft of trade secrets. OpenAI counter-sues Apple over alleged theft of trade secrets The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+      "item_ids": [
+        "item_706ea6928c481bd862d8"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 13
+    },
+    {
+      "type": "deep_dive",
+      "text": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛. 亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛 这种大模型现做的即时交互工具，能不能来一波知识付费？",
+      "item_ids": [
+        "item_47e927e579600768aba7"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 1
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
