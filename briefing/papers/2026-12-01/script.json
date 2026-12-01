@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T19:47:00.825063+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 239,
+    "est_seconds": 96
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Here is your morning briefing.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code. Programmatic Multimodal Memory: Learning to Read Long Videos with Code Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at write time.",
+      "item_ids": [
+        "item_84d199819ba1883768e6"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 22
+    },
+    {
+      "type": "headline",
+      "text": "HoloMotion-2 Technical Report. HoloMotion-2 Technical Report Achieving general purpose humanoid control requires moving beyond rigid, single format tracking interfaces to serve diverse upstream systems, from teleoperators and motion planners to high level embodied agents.",
+      "item_ids": [
+        "item_f7eab0c5f17e29a73dfe"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 14
+    },
+    {
+      "type": "headline",
+      "text": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context. Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB.",
+      "item_ids": [
+        "item_7417e960d3aed2751afe"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 22
+    },
+    {
+      "type": "deep_dive",
+      "text": "RoMA: VLM as Universal Robot Policy via Environment Scaling. RoMA: VLM as Universal Robot Policy via Environment Scaling Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world model and an end-to-end robot policy. (i) VLM as agentic world model: a VLM coding agent synthesizes 5",
+      "item_ids": [
+        "item_9445242276ec4318c855"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 32
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
