@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T02:12:54.902023+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 249,
+    "est_seconds": 101
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Good morning. Here is what is worth knowing today.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    },
+    {
+      "type": "headline",
+      "text": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents. Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose.",
+      "item_ids": [
+        "item_6cdaf33fbee0f43d4871"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 22
+    },
+    {
+      "type": "headline",
+      "text": "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent. Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent Recent advances in AI have enabled a new class of self-evolving agents capable of taking in multimodal inputs and feedback for continuous self-adaptation.",
+      "item_ids": [
+        "item_dcb4d8352f16b1aac07d"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 20
+    },
+    {
+      "type": "headline",
+      "text": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation. DominoPlanner: Making Physical Dynamics Programmable in Video Generation Physically grounded video generation aims to synthesize visually realistic videos that faithfully obey physical laws. While existing approaches offer effective control over appearance and coarse motion, they struggle to model complex physical interactions and their underlying causal dependencies.",
+      "item_ids": [
+        "item_c1c48de8cf546b3268a7"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 22
+    },
+    {
+      "type": "deep_dive",
+      "text": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents. SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, repeated perception calls, and misread visual outputs. We propose SpatialPaw, a training-free agenti",
+      "item_ids": [
+        "item_28d07cfcf2352afeb67d"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 29
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
