@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T06:09:58.984352+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 214,
+    "est_seconds": 86
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Here is your morning briefing.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "Cost-Efficient LLM Inference for Production Agents. Cost-Efficient LLM Inference for Production Agents A cost engineering guide for agent builders: prompt caching, batching, model routing and quantization, with worked numbers on which lever saves the most.",
+      "item_ids": [
+        "item_fbaa7d1f2476c0c23cc8"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 14
+    },
+    {
+      "type": "headline",
+      "text": "Agent Harness eBPF: ext Verified Policies vs Exo. Agent Harness eBPF: ext Verified Policies vs Exo How ext applies the eBPF model to agent harnesses: typed hooks, a Z3 verifier, and measured results against Exo and vanilla Claude Code.",
+      "item_ids": [
+        "item_624f7665cbb4fe3a1fb4"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 16
+    },
+    {
+      "type": "headline",
+      "text": "How we measure alignment. How we measure alignment We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "item_ids": [
+        "item_945434b71ed25cba0649"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 14
+    },
+    {
+      "type": "deep_dive",
+      "text": "The head of Zocdoc is preparing for a world without websites. The head of Zocdoc is preparing for a world without websites Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a lot as agents start to do more things — Oliver’s attitude toward AI-powered comp",
+      "item_ids": [
+        "item_7753810c8e083fb3fcff"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 36
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
