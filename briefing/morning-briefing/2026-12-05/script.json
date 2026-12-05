@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T12:17:52.803799+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 118,
+    "est_seconds": 47
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Your morning briefing is ready.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "Commitment tuning: Training reasoning models without annotated rationales. Commitment tuning: Training reasoning models without annotated rationales General Science",
+      "item_ids": [
+        "item_056234a9e40888ece134"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 7
+    },
+    {
+      "type": "headline",
+      "text": "Australian grocery giant Woolworths misled customers with fake discounts, court rules. Australian grocery giant Woolworths misled customers with fake discounts, court rules Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+      "item_ids": [
+        "item_4dd53e0b726e2c553ad5"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 15
+    },
+    {
+      "type": "headline",
+      "text": "开源中国D轮融资完成 穿越周期筑牢开发者底座. 开源中国D轮融资完成 穿越周期筑牢开发者底座 近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
+      "item_ids": [
+        "item_2ecc3555a539c0afe652"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "deep_dive",
+      "text": "The biggest obstacle to runaway AI is paying for compute. The biggest obstacle to runaway AI is paying for compute A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "item_ids": [
+        "item_01048bd8d003bebf80b5"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 17
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
