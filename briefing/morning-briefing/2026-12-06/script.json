@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T11:57:03.326151+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 118,
+    "est_seconds": 47
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Here is your morning briefing.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品. 上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品 1999年，Agent就得有记忆了",
+      "item_ids": [
+        "item_195b4d35c908d94b7e4f"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 1
+    },
+    {
+      "type": "headline",
+      "text": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了. 给机器人算时薪、给skill建工厂，逐际动力又爆非共识了 机器的身体可以被丢进火炉，但本事得留下来。",
+      "item_ids": [
+        "item_3e737e601bcf6ef3ed64"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 1
+    },
+    {
+      "type": "headline",
+      "text": "Claude之父：黄仁勋是个贪婪的人. Claude之父：黄仁勋是个贪婪的人 CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+      "item_ids": [
+        "item_544f425be02ce5ae82f6"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 1
+    },
+    {
+      "type": "deep_dive",
+      "text": "How to train your robot, with Odyssey CEO Oliver Cameron. How to train your robot, with Odyssey CEO Oliver Cameron We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the s",
+      "item_ids": [
+        "item_9f4c5b3a363371b36cb7"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 38
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
