@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T12:15:25.321850+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 185,
+    "est_seconds": 74
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Your morning briefing is ready.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness. MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness Agent框架也有苦涩的教训",
+      "item_ids": [
+        "item_bdb49b1ce2bc45dbd14a"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 1
+    },
+    {
+      "type": "headline",
+      "text": "'Cutting contact with my family was devastating, but I found peace'. 'Cutting contact with my family was devastating, but I found peace' Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+      "item_ids": [
+        "item_807d25a240eeb59758c0"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 16
+    },
+    {
+      "type": "headline",
+      "text": "Crowds gather on Bondi Beach to mark anniversary of mass shooting. Crowds gather on Bondi Beach to mark anniversary of mass shooting Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "item_ids": [
+        "item_f53820983833a826b57c"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 16
+    },
+    {
+      "type": "deep_dive",
+      "text": "Apple could build an App Store for AI agents. Apple could build an App Store for AI agents We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into. This w",
+      "item_ids": [
+        "item_2d5f451276cd678ec71e"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 35
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
