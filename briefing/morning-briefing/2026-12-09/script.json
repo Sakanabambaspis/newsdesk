@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T15:41:33.300552+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 225,
+    "est_seconds": 89
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Your morning briefing is ready.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "What Really Matters in Zero-Shot Image Captioning?. What Really Matters in Zero-Shot Image Captioning? We study the task of generating image captions from visual features without training on paired images, known as zero-shot or text-only captioning.",
+      "item_ids": [
+        "item_67aafc0b8a754675b044"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 14
+    },
+    {
+      "type": "headline",
+      "text": "HS-CVR: Test-Time Scaling with World Models for Spatial Reasoning. HS-CVR: Test-Time Scaling with World Models for Spatial Reasoning Vision-language models (VLMs) have enhanced spatial reasoning by leveraging world models to synthesize novel views. However, existing methods still face challenges in determining what to observe during visual exploration and how to effectively utilize the generated observations.",
+      "item_ids": [
+        "item_a5a4886f98d00a1c3a5a"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 22
+    },
+    {
+      "type": "headline",
+      "text": "WorldRehearsal: A Training-Free Agent System for Control and Memory in Video World Models. WorldRehearsal: A Training-Free Agent System for Control and Memory in Video World Models World models aim to simulate environments that respond to actions and remain coherent over time.",
+      "item_ids": [
+        "item_5009e2b1d96b5f1c6349"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 16
+    },
+    {
+      "type": "deep_dive",
+      "text": "Safety Alignment for Reasoning Models via Segment-aware Reinforcement Learning with On-Policy Self-Reflective Distillation. Safety Alignment for Reasoning Models via Segment-aware Reinforcement Learning with On-Policy Self-Reflective Distillation Large reasoning models (LRMs) generate explicit intermediate reasoning for complex problem solving, but introduce safety risks in both reasoning traces and final responses. RL-based safety alignment uses external verifiers to improve safety generalization, yet its sequence-level rewards uniformly update reasoning and final-answer segments as well as safety-critical and irrelevant tokens. Recent on",
+      "item_ids": [
+        "item_460e31d71337cd66df34"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 31
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
