@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T19:17:46.510176+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 243,
+    "est_seconds": 97
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Good morning. Here is what is worth knowing today.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    },
+    {
+      "type": "headline",
+      "text": "OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision. OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision Personalized agents are designed to support users over extended horizons by maintaining coherent memories of user preferences and behaviors that align with users' evolving goals.",
+      "item_ids": [
+        "item_a97e7d0dfcdbe623fa55"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 18
+    },
+    {
+      "type": "headline",
+      "text": "CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval. CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval Graph Retrieval-Augmented Generation (GraphRAG) facilitates multi-hop reasoning by exploiting relational structures among entities and passages. Recent advances in agentic RAG highlight the benefits of iterative retrieval and reasoning, motivating the extension of GraphRAG to multi-turn settings.",
+      "item_ids": [
+        "item_2fe4d1decc94f7c22460"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 22
+    },
+    {
+      "type": "headline",
+      "text": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction. WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction Turning a real-world observation or user instruction into a persistent interactive world requires unifying spatial structure, physical causality, continuous editing, and real-time photorealistic synthesis around one evolving state.",
+      "item_ids": [
+        "item_3a35d4434280a83127de"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 18
+    },
+    {
+      "type": "deep_dive",
+      "text": "EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator. EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator Natural-language hints can guide language-model agent training, but their usefulness depends on the agent's current policy and can change as learning progresses. A central challenge is therefore to adapt hints to the evolving agent using feedback from task outcomes. We introduce EvoHint, a framework that jointly trains an agent and a dedicated generator of reflective hints: guidance conditioned on",
+      "item_ids": [
+        "item_12d1c5aa21d490397f49"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 31
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}

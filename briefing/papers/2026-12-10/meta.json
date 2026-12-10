@@ -1,0 +1,28 @@
+{
+  "format": "episode-archive@1",
+  "date": "2026-12-10",
+  "station": "papers",
+  "guid": "papers-2026-12-10",
+  "workflow": {
+    "name": "default-morning",
+    "version": 1
+  },
+  "code_commit": "0ea4c920f694b8c212d4a1f94c05968fb03214e4",
+  "digest": {
+    "method": "extractive",
+    "verdict_method": "skipped:llm_error:all 1 model(s) failed — glm-5.3-flash: LLM returned HTTP 429: {\"error\":{\"code\":\"1113\",\"message\":\"余额不足或无可用资源包,请充值。\"}}",
+    "items_in_window": 228
+  },
+  "script": {
+    "method": "extractive",
+    "words": 243,
+    "est_seconds": 97
+  },
+  "tts": {
+    "engine": "edge-tts",
+    "chunks": 8,
+    "duration_seconds": 127.9
+  },
+  "episode_path": "audio/2026-12-10.mp3",
+  "archived_at": "2026-12-10T19:18:26.935727+08:00"
+}
