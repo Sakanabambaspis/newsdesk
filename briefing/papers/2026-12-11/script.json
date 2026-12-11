@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T20:03:19.192037+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 206,
+    "est_seconds": 82
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Your morning briefing is ready.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking. From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking Design verification is central to hardware development, where creating sufficient tests and closing design coverage remain key challenges.",
+      "item_ids": [
+        "item_22d0762e33191a901460"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 18
+    },
+    {
+      "type": "headline",
+      "text": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search. MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning.",
+      "item_ids": [
+        "item_65b5c945ef50aef8e1c0"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 18
+    },
+    {
+      "type": "headline",
+      "text": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation. DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation.",
+      "item_ids": [
+        "item_697a5f41dc352c7899d4"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 14
+    },
+    {
+      "type": "deep_dive",
+      "text": "CARTER: Capability-Aware Reinforcement for Tool-Efficient visual Reasoning. CARTER: Capability-Aware Reinforcement for Tool-Efficient visual Reasoning External tools extend the problem-solving capabilities of multimodal large language models (MLLMs) on complex visual tasks. However, we identify two forms of tool overuse that undermine the efficiency of agentic visual reasoning: Unnecessary Tool Invocation, where models invoke tools despite sufficient internal reasoning capabilities, and Redundant Tool Interaction, where excessive, low-yield call",
+      "item_ids": [
+        "item_fee97a2ca1fc43b1bad7"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 26
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
