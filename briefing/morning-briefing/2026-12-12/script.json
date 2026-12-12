@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T20:21:25.462853+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 265,
+    "est_seconds": 106
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Good morning. Here is what is worth knowing today.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    },
+    {
+      "type": "headline",
+      "text": "Advice for new people in ML. Advice for new people in ML I was invited to give a talk at the New in ML workshop at NeurIPS 2026. This workshop is designed for people attending their first ML conference in how to establish themselves in the research community, and to grow into successful contributors.",
+      "item_ids": [
+        "item_a0896579290995b9e3f2"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 22
+    },
+    {
+      "type": "headline",
+      "text": "GPT-6.3 Astra Closes the Gap at a Quarter of the Price. GPT-6.3 Astra Closes the Gap at a Quarter of the Price OpenAI's Astra lands 1 point behind Fable 5.2 at 4x lower cost, Sculta ships a 1.7 MB Blender replacement for AI agents, and Unicode normalization is quietly tripling your token bills.",
+      "item_ids": [
+        "item_bea75b7505a7930348c4"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 21
+    },
+    {
+      "type": "headline",
+      "text": "Punch, the internet-famous monkey, dies aged one at Japanese zoo. Punch, the internet-famous monkey, dies aged one at Japanese zoo The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
+      "item_ids": [
+        "item_37fb8672097687454095"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 16
+    },
+    {
+      "type": "deep_dive",
+      "text": "Meta’s Muse Charm is a little too cute. Meta’s Muse Charm is a little too cute Aw, just look at that guy. The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't mediated by Apple or Google. But as for, like, real people? I'm confused. The Muse Charm looks like an oversized smar",
+      "item_ids": [
+        "item_6a56f766ef28d043fef3"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 39
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
