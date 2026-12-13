@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T18:02:42.709324+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 202,
+    "est_seconds": 80
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Your morning briefing is ready.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "Ryanair and Jet2 hit by data breach on 575,000 passengers. Ryanair and Jet2 hit by data breach on 575,000 passengers Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "item_ids": [
+        "item_2baeb73a48c088a68f44"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 16
+    },
+    {
+      "type": "headline",
+      "text": "'It's a catastrophe': Moment blast rips through Serbia explosives factory. 'It's a catastrophe': Moment blast rips through Serbia explosives factory A number of people are dead and hundreds injured, local officials say.",
+      "item_ids": [
+        "item_c54f330fe93cfe0929f4"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 13
+    },
+    {
+      "type": "headline",
+      "text": "AI fan films have none of their low-budget predecessors’ human charm. AI fan films have none of their low-budget predecessors’ human charm Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters.",
+      "item_ids": [
+        "item_a9c456a3b56e835a632b"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 16
+    },
+    {
+      "type": "deep_dive",
+      "text": "Researchers derailed AI cyberattacks with video games. Researchers derailed AI cyberattacks with video games Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger.",
+      "item_ids": [
+        "item_6cdfccfe5e211bc722cc"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 29
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
