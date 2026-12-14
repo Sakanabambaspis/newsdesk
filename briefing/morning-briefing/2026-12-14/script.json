@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T18:43:21.836437+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 91,
+    "est_seconds": 36
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Your morning briefing is ready.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "2026年度AI十大趋势发布｜量子位智库. 2026年度AI十大趋势发布｜量子位智库 如何组织智能成为关键命题",
+      "item_ids": [
+        "item_62fb78ed55607c0d1b29"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 1
+    },
+    {
+      "type": "headline",
+      "text": "Researchers found that video games like Tetris can hinder AI cyberattacks. Researchers found that video games like Tetris can hinder AI cyberattacks Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "item_ids": [
+        "item_3651c963154d2b1618d8"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 15
+    },
+    {
+      "type": "headline",
+      "text": "There’s more to the AI viking slop that’s circulating the internet. There’s more to the AI viking slop that’s circulating the internet These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "item_ids": [
+        "item_be0d035cc46cc8586382"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 13
+    },
+    {
+      "type": "deep_dive",
+      "text": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027. 经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027 量子计算将以“双指数规律”增长",
+      "item_ids": [
+        "item_865e280c07e3c320bc9d"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 1
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
