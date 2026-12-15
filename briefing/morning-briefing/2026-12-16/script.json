@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:46:13.538202+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 196,
+    "est_seconds": 78
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Your morning briefing is ready.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs. PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs Personal preferences shape real-world decisions through rich structures, including composition, priority, trade-offs, contextual scope, optimization, and temporal ordering.",
+      "item_ids": [
+        "item_822913f6a5cd201b241b"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 12
+    },
+    {
+      "type": "headline",
+      "text": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors. GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO).",
+      "item_ids": [
+        "item_f56c9c591a457f8cbe1b"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 13
+    },
+    {
+      "type": "headline",
+      "text": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?. Provenance Tracing for World Models: Was This Agent Trained in My World Model? World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions.",
+      "item_ids": [
+        "item_04104e6324efc8b1ae2f"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 19
+    },
+    {
+      "type": "deep_dive",
+      "text": "Direct Text-Driven Humanoid Control as Motion Diffusion. Direct Text-Driven Humanoid Control as Motion Diffusion Text-driven humanoid control either pairs a kinematic motion generator with a separate tracking policy or trains a direct action-space policy via teacher imitation. Both paradigms still rely on a separately trained tracker, incurring heavy compute and semantic degradation when plans cannot be tracked, or imitation errors that guarantee neither physical stability nor text alignment. We eliminate th",
+      "item_ids": [
+        "item_628e9586faa156d8cf8e"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 28
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
