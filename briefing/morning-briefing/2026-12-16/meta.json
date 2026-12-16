@@ -7,22 +7,22 @@
     "name": "default-morning",
     "version": 1
   },
-  "code_commit": "5576b059853da7f682407b0aa70a74c737b9eb92",
+  "code_commit": "2ab586130334918515f752736c0f5e83c9727ed6",
   "digest": {
     "method": "extractive",
     "verdict_method": "skipped:llm_error:all 1 model(s) failed — glm-5.3-flash: LLM returned HTTP 429: {\"error\":{\"code\":\"1113\",\"message\":\"余额不足或无可用资源包,请充值。\"}}",
-    "items_in_window": 130
+    "items_in_window": 306
   },
   "script": {
     "method": "extractive",
-    "words": 196,
+    "words": 197,
     "est_seconds": 78
   },
   "tts": {
     "engine": "edge-tts",
     "chunks": 8,
-    "duration_seconds": 99.9
+    "duration_seconds": 104.6
   },
   "episode_path": "audio/2026-12-16.mp3",
-  "archived_at": "2026-12-16T00:46:58.770328+08:00"
+  "archived_at": "2026-12-16T18:15:03.159224+08:00"
 }

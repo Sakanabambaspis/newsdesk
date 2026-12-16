@@ -1,9 +1,9 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T00:46:13.538202+08:00",
+  "generated_at": "2026-12-16T18:14:04.591023+08:00",
   "method": "extractive",
   "stats": {
-    "words": 196,
+    "words": 197,
     "est_seconds": 78
   },
   "sections": [
@@ -16,39 +16,39 @@
     },
     {
       "type": "headline",
-      "text": "PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs. PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs Personal preferences shape real-world decisions through rich structures, including composition, priority, trade-offs, contextual scope, optimization, and temporal ordering.",
+      "text": "Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems.",
       "item_ids": [
-        "item_822913f6a5cd201b241b"
+        "item_f3778ffa9d59a2774f03"
       ],
       "voice": "en-US-AriaNeural",
-      "est_seconds": 12
+      "est_seconds": 6
     },
     {
       "type": "headline",
-      "text": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors. GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO).",
+      "text": "World Models for Visual Fusion: Persistent Scene Estimation under Sensor Degradation. World Models for Visual Fusion: Persistent Scene Estimation under Sensor Degradation Visual fusion seeks to recover a coherent physical scene from complementary sensors for dependable open-world perception.",
       "item_ids": [
-        "item_f56c9c591a457f8cbe1b"
+        "item_75379f01578c101642ed"
       ],
       "voice": "en-US-AriaNeural",
-      "est_seconds": 13
+      "est_seconds": 15
     },
     {
       "type": "headline",
-      "text": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?. Provenance Tracing for World Models: Was This Agent Trained in My World Model? World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions.",
+      "text": "Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization. Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization Vision language models (VLMs) perform well at interpreting satellite and remote sensing imagery for tasks such as land use classification, infrastructure identification, and environmental monitoring. However, they remain prone to plausible but unsupported claims.",
       "item_ids": [
-        "item_04104e6324efc8b1ae2f"
+        "item_96486a315e3a7b4edf44"
       ],
       "voice": "en-US-AriaNeural",
-      "est_seconds": 19
+      "est_seconds": 20
     },
     {
       "type": "deep_dive",
-      "text": "Direct Text-Driven Humanoid Control as Motion Diffusion. Direct Text-Driven Humanoid Control as Motion Diffusion Text-driven humanoid control either pairs a kinematic motion generator with a separate tracking policy or trains a direct action-space policy via teacher imitation. Both paradigms still rely on a separately trained tracker, incurring heavy compute and semantic degradation when plans cannot be tracked, or imitation errors that guarantee neither physical stability nor text alignment. We eliminate th",
+      "text": "Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL. Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL Reinforcement learning (RL) has become the dominant paradigm for training LLM-based agents on tool-use tasks, yet most existing work trains under a single fixed orchestration such as ReAct throughout the RL process. Orchestrations are not neutral wrappers: they encode distinct inductive biases in problem decomposition and tool use, yielding complementary task type specific strengths. This orchestr",
       "item_ids": [
-        "item_628e9586faa156d8cf8e"
+        "item_e4fa1d37a6dbbc2ea3fd"
       ],
       "voice": "en-US-AriaNeural",
-      "est_seconds": 28
+      "est_seconds": 31
     },
     {
       "type": "close",
