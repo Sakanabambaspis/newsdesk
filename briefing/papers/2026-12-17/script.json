@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T11:15:54.397777+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 220,
+    "est_seconds": 88
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Good morning. Here is what is worth knowing today.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    },
+    {
+      "type": "headline",
+      "text": "CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers. CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers Diffusion Transformers (DiTs) with full spatiotemporal attention achieve high-fidelity video and audiovisual generation, yet quadratic cost overlong token sequences dominates inference latency.",
+      "item_ids": [
+        "item_53dcab633a57466a5aad"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 15
+    },
+    {
+      "type": "headline",
+      "text": "Chain-of-World: Video Editing Where the World Follows the Laws of Physics. Chain-of-World: Video Editing Where the World Follows the Laws of Physics Video editing is an important problem in computer vision. Although great progress has been achieved with diffusion models, existing methods often fail to keep edits consistent with physical laws.",
+      "item_ids": [
+        "item_bd0b5ebd439a2f8e7738"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 20
+    },
+    {
+      "type": "headline",
+      "text": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure. Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds.",
+      "item_ids": [
+        "item_6275e59530852653e067"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 17
+    },
+    {
+      "type": "deep_dive",
+      "text": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?. Can Weight-Space Programming Replace GRPO for LLM Post-Training? Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning for post-training. To investigate this, we evaluate WSP against GRPO under a matched protocol across language models and four reasoning benchmarks, introducing the Format-Content",
+      "item_ids": [
+        "item_efcea8b62f38f9f2a246"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 28
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
