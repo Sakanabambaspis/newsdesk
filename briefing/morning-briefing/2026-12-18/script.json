@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T10:12:40.324432+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 231,
+    "est_seconds": 94
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Good morning. Here is what is worth knowing today.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    },
+    {
+      "type": "headline",
+      "text": "Vector Graphics Generation: Structured Visual Program Synthesis, Editing, and Evaluations. Vector Graphics Generation: Structured Visual Program Synthesis, Editing, and Evaluations Scalable Vector Graphics (SVG) and related vector formats encode images as editable, resolution-independent programs used across digital design, scientific communication, document authoring, and user interfaces.",
+      "item_ids": [
+        "item_1ebfd6b97a113b30906e"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 18
+    },
+    {
+      "type": "headline",
+      "text": "Signal’s Meredith Whittaker warns AI could end private messaging within two years. Signal’s Meredith Whittaker warns AI could end private messaging within two years Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal.",
+      "item_ids": [
+        "item_5fecc9d7a6dd8665369b"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 18
+    },
+    {
+      "type": "headline",
+      "text": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems. Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems Cloud observability and AIOps pipelines are often evaluated on loud faults such as crashes, resource spikes, and packet drops.",
+      "item_ids": [
+        "item_9fe3940aac453c7f7e06"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 16
+    },
+    {
+      "type": "deep_dive",
+      "text": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings. Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Because users query their history from fallible memory across recurring daily routines and under limited camera field of view, their questions frequently contain false premises, referential or temporal ambiguities, or unverifiable details. Existing v",
+      "item_ids": [
+        "item_557b0f8b226f082726d8"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 34
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
