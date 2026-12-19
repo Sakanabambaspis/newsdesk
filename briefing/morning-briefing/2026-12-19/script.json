@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T10:03:48.757907+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 153,
+    "est_seconds": 61
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Good morning. Here is what is worth knowing today.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    },
+    {
+      "type": "headline",
+      "text": "Staying in the loop: Measuring human oversight of agent-mediated AI research. Staying in the loop: Measuring human oversight of agent-mediated AI research OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "item_ids": [
+        "item_88f5bfc0a828ea1a25fb"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 18
+    },
+    {
+      "type": "headline",
+      "text": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’. Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’ Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology.",
+      "item_ids": [
+        "item_7d4d9ecdf3e686847ec4"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 14
+    },
+    {
+      "type": "headline",
+      "text": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen. Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen It looks like Google will sneak one more model release in at the end of 2026, capping off a year of highs and lows for the company's AI efforts.",
+      "item_ids": [
+        "item_6dbaaf2820c5bc2b81d7"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 20
+    },
+    {
+      "type": "deep_dive",
+      "text": "对话陈安妮：搞破产了都要做仿生Agent. 对话陈安妮：搞破产了都要做仿生Agent Livo要做仿生大脑。",
+      "item_ids": [
+        "item_da9054b3f62c4cf4f3d8"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 1
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
