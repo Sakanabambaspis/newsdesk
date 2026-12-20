@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T09:53:50.691329+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 233,
+    "est_seconds": 94
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Your morning briefing is ready.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "Anthropic’s guardrails against open science will rapidly increase AI risk. Anthropic’s guardrails against open science will rapidly increase AI risk Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research.",
+      "item_ids": [
+        "item_6cca9118be0c4ecd99ed"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 16
+    },
+    {
+      "type": "headline",
+      "text": "The year AI got better, and the backlash got worse. The year AI got better, and the backlash got worse Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.",
+      "item_ids": [
+        "item_a077186f78fc98deaefc"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 22
+    },
+    {
+      "type": "headline",
+      "text": "How Tulum's 'barefoot-luxury' tourism boom went bust. How Tulum's 'barefoot-luxury' tourism boom went bust Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+      "item_ids": [
+        "item_6424e3220bfaf11e7812"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 15
+    },
+    {
+      "type": "deep_dive",
+      "text": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap. Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap In between my longer Ahead of AI articles, I often post shorter write-ups on Substack Notes and other platforms discussing or sharing relatively timely LLM- and AI-related developments. I’ve collected a few of them here, including new open-weight LLM releases and some interesting developments on the proprietary LLM front. Last weekend, I joined a book club for a Q&A about Build a Reasoning Model (",
+      "item_ids": [
+        "item_3fbbf264c926e4723d65"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 35
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
