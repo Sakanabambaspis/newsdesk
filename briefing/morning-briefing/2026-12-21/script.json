@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T10:02:39.626020+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 101,
+    "est_seconds": 40
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Here is your morning briefing.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "Serbia seeks international help to investigate factory explosion. Serbia seeks international help to investigate factory explosion Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "item_ids": [
+        "item_a6a07d496f0a41892ead"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 17
+    },
+    {
+      "type": "headline",
+      "text": "Australia's Home Affairs department hit in latest wave of cyber-attacks. Australia's Home Affairs department hit in latest wave of cyber-attacks A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "item_ids": [
+        "item_313c9402718b2f2cbd25"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 15
+    },
+    {
+      "type": "headline",
+      "text": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练. A社对外限速对内放行，下一代Opus不许外人用于大模型预训练 A社禁止外人用Claude研究预训练，自家模型却不受限",
+      "item_ids": [
+        "item_2218827a1628241f1831"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 1
+    },
+    {
+      "type": "deep_dive",
+      "text": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得. 论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得 还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
+      "item_ids": [
+        "item_0f8047de9bc1caba7367"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 1
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
