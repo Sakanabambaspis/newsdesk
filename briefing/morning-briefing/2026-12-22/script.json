@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T11:54:56.356070+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 249,
+    "est_seconds": 99
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Here is your morning briefing.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap. Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap Hi, I’m Sebastian Raschka. Welcome to the first episode of Ahead of AI to Go! I’m planning to experiment a bit with this podcast.",
+      "item_ids": [
+        "item_1a072e66fbee39d71945"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 18
+    },
+    {
+      "type": "headline",
+      "text": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out. AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "item_ids": [
+        "item_d0d62d9c79f15de0d28b"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 20
+    },
+    {
+      "type": "headline",
+      "text": "Earendil releases Pi Roam, an open source agentic operating system. Earendil releases Pi Roam, an open source agentic operating system Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "item_ids": [
+        "item_03c0ca85acbc4827aca7"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 18
+    },
+    {
+      "type": "deep_dive",
+      "text": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI. Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the namesake of the Decoder program. Nilay, thank you for joining us right bef",
+      "item_ids": [
+        "item_50cb8b93fdd07ac47096"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 37
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
