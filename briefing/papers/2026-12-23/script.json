@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T11:20:08.079838+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 212,
+    "est_seconds": 85
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Your morning briefing is ready.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "Three Domains, One Direction: Reasoning-Calibration Steering Transfers Across Domains. Three Domains, One Direction: Reasoning-Calibration Steering Transfers Across Domains Activation steering modifies model behavior at inference time using directions extracted from internal representations.",
+      "item_ids": [
+        "item_6a90a4aa977d095ee0f9"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 13
+    },
+    {
+      "type": "headline",
+      "text": "Code as Memory: Succinct World Modeling for Long-Horizon Video Generation. Code as Memory: Succinct World Modeling for Long-Horizon Video Generation Existing video generation models remain constrained in maintaining long-horizon consistency, frequently forgetting previously observed scene structure and appearance across extended trajectories and viewpoints.",
+      "item_ids": [
+        "item_7b754ff0100b9b8a00bb"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 17
+    },
+    {
+      "type": "headline",
+      "text": "Material-Informed Agentic Framework for Unified STEM Image Restoration. Material-Informed Agentic Framework for Unified STEM Image Restoration Atomic-resolution scanning transmission electron microscopy (STEM) images often suffer from coupled degradations, including electron counting fluctuations, detector anomalies, and scan distortions. STEM image restoration requires suppressing these degradations while preserving atomic-column positions and intensities.",
+      "item_ids": [
+        "item_09eed1a4c323e96603bc"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 20
+    },
+    {
+      "type": "deep_dive",
+      "text": "RLPgR: Reinforcement Learning from Dependency-Aware Progress Rewards. RLPgR: Reinforcement Learning from Dependency-Aware Progress Rewards Group-relative policy optimization (GRPO) provides a stable recipe for outcome-based RL on language model reasoning, but its credit assignment is coarse: it broadcasts a single trajectory advantage to every token, regardless of how individual steps contribute to the outcome. We call this the uniform-broadcast failure mode and address it with RLPgR, a dependency-aware rescaling of the existing GRPO",
+      "item_ids": [
+        "item_993644f96f2c8c610d1b"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 29
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
