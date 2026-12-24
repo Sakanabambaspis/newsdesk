@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T11:14:29.903416+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 205,
+    "est_seconds": 83
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Good morning. Here is what is worth knowing today.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    },
+    {
+      "type": "headline",
+      "text": "MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation. MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation Video world models must preserve scene identity and physical state evolution even when a scene is temporarily unobserved.",
+      "item_ids": [
+        "item_6daff84ee44aba2dad3a"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 17
+    },
+    {
+      "type": "headline",
+      "text": "ComAgent3D: An Agentic System for Point Cloud Completion in the Wild. ComAgent3D: An Agentic System for Point Cloud Completion in the Wild Point cloud completion aims to recover complete object geometry from partial observations, yet reliable completion of real-world scans remains challenging.",
+      "item_ids": [
+        "item_1907fc417fa0dccf5599"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 17
+    },
+    {
+      "type": "headline",
+      "text": "Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition. Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition Large language models have advanced automatic speech recognition (ASR), improving multilingual and dialectal recognition and contextual understanding.",
+      "item_ids": [
+        "item_19a4b20f6aa636432027"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 15
+    },
+    {
+      "type": "deep_dive",
+      "text": "Capabilities of Gemini 4 in Medicine. Capabilities of Gemini 4 in Medicine Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind. Evaluation must move beyond static, text-only benchmarks to test retrieval and synthesis from electronic health records (EHRs), multimodal and agentic reasoning, patient and care-team interactions, and clinical software operatio",
+      "item_ids": [
+        "item_802d412c87135e3eead4"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 26
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
