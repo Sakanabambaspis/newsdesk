@@ -1,0 +1,28 @@
+{
+  "format": "episode-archive@1",
+  "date": "2026-12-25",
+  "station": "morning-briefing",
+  "guid": "morning-briefing-2026-12-25",
+  "workflow": {
+    "name": "default-morning",
+    "version": 1
+  },
+  "code_commit": "d81a8bf5cbcb685e3f294cc3c9ea062ad42d3178",
+  "digest": {
+    "method": "extractive",
+    "verdict_method": "skipped:llm_error:all 1 model(s) failed — glm-5.3-flash: LLM returned HTTP 429: {\"error\":{\"code\":\"1113\",\"message\":\"余额不足或无可用资源包,请充值。\"}}",
+    "items_in_window": 57
+  },
+  "script": {
+    "method": "extractive",
+    "words": 231,
+    "est_seconds": 92
+  },
+  "tts": {
+    "engine": "edge-tts",
+    "chunks": 8,
+    "duration_seconds": 113.7
+  },
+  "episode_path": "audio/2026-12-25.mp3",
+  "archived_at": "2026-12-25T11:04:53.483471+08:00"
+}
