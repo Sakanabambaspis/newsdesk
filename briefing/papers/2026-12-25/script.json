@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T11:03:58.379101+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 231,
+    "est_seconds": 92
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Your morning briefing is ready.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "Learning Optimal Transfer Paths for Gradual Domain Adaptation via Reinforcement Learning. Learning Optimal Transfer Paths for Gradual Domain Adaptation via Reinforcement Learning Selecting an optimal transfer path, defined by which intermediate domains to visit and in what order, is crucial yet underexplored in Gradual Domain Adaptation (GDA), as it strongly influences stability, efficiency, and final accuracy.",
+      "item_ids": [
+        "item_335f8ebd8373ddee0bb0"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 22
+    },
+    {
+      "type": "headline",
+      "text": "Certified Robustness for Deep Reinforcement Learning: A Survey. Certified Robustness for Deep Reinforcement Learning: A Survey Deep Reinforcement Learning (DRL) plays a crucial role in Artificial Intelligence (AI) and has made remarkable advances in solving sequential decision-making problems. Robustness is essential for DRL agents in defending against environmental or adversarial noise that causes misleading signals.",
+      "item_ids": [
+        "item_29851a9c9845e38dd41a"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 22
+    },
+    {
+      "type": "headline",
+      "text": "Improving Attacks on Agents with Adversarial Decision Support. Improving Attacks on Agents with Adversarial Decision Support LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks.",
+      "item_ids": [
+        "item_77094af6c91b0e2c8304"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 13
+    },
+    {
+      "type": "deep_dive",
+      "text": "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution. Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution Reinforcement learning with verifiable rewards has driven strong progress in mathematical reasoning, but self-evolving methods that generate their own problems lack reference answers. Existing frameworks rely on the Solver's majority vote for pseudo-labels; this signal often fails on hard boundary problems and trains the model on shared errors. To address this challenge, we propose Anchored Co-Evo",
+      "item_ids": [
+        "item_c2104fa054b045a3ec60"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 29
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
