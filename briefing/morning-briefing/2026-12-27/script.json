@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T10:32:40.878355+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 123,
+    "est_seconds": 48
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Here is your morning briefing.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "Rescuers search for survivors after deadly Ecuador landslides. Rescuers search for survivors after deadly Ecuador landslides At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+      "item_ids": [
+        "item_0f5680de6aed0b705c82"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 14
+    },
+    {
+      "type": "headline",
+      "text": "Japan's defence minister admits failures over soldier's death. Japan's defence minister admits failures over soldier's death The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+      "item_ids": [
+        "item_3c6ebb757679df709cbf"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 13
+    },
+    {
+      "type": "headline",
+      "text": "千次才5元！DeepSeek开放图片搜索API. 千次才5元！DeepSeek开放图片搜索API 支持以文搜图、以图搜图及局部区域搜索。",
+      "item_ids": [
+        "item_107e4e7a7b9253d1af02"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 1
+    },
+    {
+      "type": "deep_dive",
+      "text": "Cockroaches, memes and cricket: What got India talking in 2026. Cockroaches, memes and cricket: What got India talking in 2026 Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+      "item_ids": [
+        "item_649b26c52808dd680777"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 14
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
