@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T10:50:13.066733+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 105,
+    "est_seconds": 42
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Your morning briefing is ready.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了. 模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了 AI正式进入许愿创作时代",
+      "item_ids": [
+        "item_e2f40d81fce7a2a074e8"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 1
+    },
+    {
+      "type": "headline",
+      "text": "Police use stun grenades and water cannon on Tel Aviv protesters. Police use stun grenades and water cannon on Tel Aviv protesters Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
+      "item_ids": [
+        "item_c27756a77e0ea8214237"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 16
+    },
+    {
+      "type": "headline",
+      "text": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention. US ambassador says Cuba's regime is 'shaky' as military activity draws attention UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "item_ids": [
+        "item_49927352bd46dd0308f9"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 18
+    },
+    {
+      "type": "deep_dive",
+      "text": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」. 237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」 神经网络只是通向AGI的「脚手架」吗？",
+      "item_ids": [
+        "item_a166e6d943b905f7445b"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 1
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
