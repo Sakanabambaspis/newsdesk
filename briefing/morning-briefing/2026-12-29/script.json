@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T12:41:07.415158+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 154,
+    "est_seconds": 61
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Your morning briefing is ready.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "I’m ready to hand my inbox over to AI. I’m ready to hand my inbox over to AI If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again.",
+      "item_ids": [
+        "item_5a5a3ce35c17703f7934"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 20
+    },
+    {
+      "type": "headline",
+      "text": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务. MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务 通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+      "item_ids": [
+        "item_a8074b50b992c26f5cfa"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 1
+    },
+    {
+      "type": "headline",
+      "text": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本. openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本 成本节省率最高达66.5%",
+      "item_ids": [
+        "item_a18fabe2012750c36ce3"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "deep_dive",
+      "text": "2026 was the year that AI changed security forever. 2026 was the year that AI changed security forever The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels. Let’s unpack. Muse: The poster child for AI",
+      "item_ids": [
+        "item_ef8ec742d78d6dd3ff2b"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 32
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
