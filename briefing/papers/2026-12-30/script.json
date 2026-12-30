@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T11:31:39.145645+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 224,
+    "est_seconds": 90
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Here is your morning briefing.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "Continual Self-Improvement for Personal Agents. Continual Self-Improvement for Personal Agents Reinforcement learning with verifiable rewards (RLVR) has unlocked strong reasoning and tool-use capabilities in large language models, yet bringing recursive self-improvement (RSI) to personal agents remains constrained by the cost of authoring user-specific tasks and verifiers without eroding general competence.",
+      "item_ids": [
+        "item_9e9c25ceb4e7ff2b13e0"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 20
+    },
+    {
+      "type": "headline",
+      "text": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models. MemGist: Towards Autonomous Hybrid Memory for Large Language Models The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms.",
+      "item_ids": [
+        "item_9ba2e5b90d0c9790641a"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 16
+    },
+    {
+      "type": "headline",
+      "text": "Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation. Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation Large Reasoning Models trained with reinforcement learning and long Chain-of-Thought supervision perform well on mathematics, formal logic, programming, and scientific tasks, but their reasoning traces frequently become longer and more repetitive than accuracy gains justify.",
+      "item_ids": [
+        "item_24ab42b685feebc6eaef"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 22
+    },
+    {
+      "type": "deep_dive",
+      "text": "VISPO: Verification-State-Aware Policy Optimization for Reliable Multimodal Reasoning. VISPO: Verification-State-Aware Policy Optimization for Reliable Multimodal Reasoning Reinforcement learning with verifiable rewards is crucial for enhancing the complex reasoning capabilities of multimodal language models. However, existing paradigms primarily rely on outcome supervision, providing sparse guidance for intermediate reasoning and lacking reliable verification signals to mitigate hallucination propagation. To address these limitations, we propose VISPO, Verification-",
+      "item_ids": [
+        "item_c9fc31a48742fd6d176b"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 26
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
