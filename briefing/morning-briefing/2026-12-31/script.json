@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T11:42:25.584027+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 238,
+    "est_seconds": 95
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Your morning briefing is ready.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 2
+    },
+    {
+      "type": "headline",
+      "text": "Decoding Trajectory Forgetting: Continual Reinforcement Learning for Diffusion Large Language Models via Trajectory Alignment. Decoding Trajectory Forgetting: Continual Reinforcement Learning for Diffusion Large Language Models via Trajectory Alignment Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly.",
+      "item_ids": [
+        "item_1c8dbd98920af44228f8"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 22
+    },
+    {
+      "type": "headline",
+      "text": "Flow Map Credit Assignment for Diffusion Reinforcement Learning. Flow Map Credit Assignment for Diffusion Reinforcement Learning Online reinforcement learning aligns diffusion and flow models to terminal rewards, but accurate step-level credit assignment remains noisy and costly.",
+      "item_ids": [
+        "item_b9f90ac0b7e23ad9f886"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 14
+    },
+    {
+      "type": "headline",
+      "text": "Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions. Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions As large language models (LLMs) based agents increasingly serve as interfaces for retrieving and reasoning over multimodal information, structured video descriptions offer an efficient textual representation of video content.",
+      "item_ids": [
+        "item_51f9fbee1ccd121203ad"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 20
+    },
+    {
+      "type": "deep_dive",
+      "text": "Teaching Video Agents When and Where to Look with Counterfactual Information Gain. Teaching Video Agents When and Where to Look with Counterfactual Information Gain Video agents that actively retrieve fine-grained visual evidence during reasoning have shown strong potential for long video understanding. However, frame retrieval can incur high context token costs, and irrelevant retrieval can introduce noise that reduces model performance. An efficient agent must decide when to look (whether to retrieve more evidence or answer directly) and where to look (whic",
+      "item_ids": [
+        "item_001a80a49eeb616b2598"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 33
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
