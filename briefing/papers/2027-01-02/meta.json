@@ -1,0 +1,28 @@
+{
+  "format": "episode-archive@1",
+  "date": "2027-01-02",
+  "station": "papers",
+  "guid": "papers-2027-01-02",
+  "workflow": {
+    "name": "default-morning",
+    "version": 1
+  },
+  "code_commit": "1ca12b2e3b5a12ad86747a290f444e90bb2b74ef",
+  "digest": {
+    "method": "extractive",
+    "verdict_method": "skipped:no_items",
+    "items_in_window": 0
+  },
+  "script": {
+    "method": "extractive",
+    "words": 19,
+    "est_seconds": 8
+  },
+  "tts": {
+    "engine": "edge-tts",
+    "chunks": 2,
+    "duration_seconds": 8.5
+  },
+  "episode_path": "audio/2027-01-02.mp3",
+  "archived_at": "2027-01-02T11:21:33.959297+08:00"
+}
