@@ -1,0 +1,61 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T11:24:37.563985+08:00",
+  "method": "extractive",
+  "stats": {
+    "words": 158,
+    "est_seconds": 64
+  },
+  "sections": [
+    {
+      "type": "cold_open",
+      "text": "Good morning. Here is what is worth knowing today.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    },
+    {
+      "type": "headline",
+      "text": "In pictures: World rings in new year with spectacular celebrations. In pictures: World rings in new year with spectacular celebrations People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "item_ids": [
+        "item_48ab206c12f80e602934"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 16
+    },
+    {
+      "type": "headline",
+      "text": "Physical AI’s big year came with warning signs of a possible slowdown.",
+      "item_ids": [
+        "item_2e1d2af3602328b64420"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 5
+    },
+    {
+      "type": "headline",
+      "text": "'A flood of emotions' - One year on from deadly Swiss ski resort fire. 'A flood of emotions' - One year on from deadly Swiss ski resort fire Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
+      "item_ids": [
+        "item_d432c9bc24e8a881e2fe"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 19
+    },
+    {
+      "type": "deep_dive",
+      "text": "Trump raises US auto tariffs on Canada in trade war escalation. Trump raises US auto tariffs on Canada in trade war escalation Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "item_ids": [
+        "item_917fbf6f107520a25f42"
+      ],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 16
+    },
+    {
+      "type": "close",
+      "text": "That's the briefing — the full digest has the details.",
+      "item_ids": [],
+      "voice": "en-US-AriaNeural",
+      "est_seconds": 4
+    }
+  ]
+}
